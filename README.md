@@ -1,4 +1,4 @@
-# dev-agent-plugin
+# agent-plugin-for-dev
 
 Development skills that work in Claude Code and Antigravity (`agy`). This repository is a single plugin named `yu-dev`.
 
@@ -7,14 +7,14 @@ Development skills that work in Claude Code and Antigravity (`agy`). This reposi
 ### Claude Code
 
 ```
-/plugin marketplace add yu-fukunaga/dev-agent-plugin
-/plugin install yu-dev@dev-agent-plugin
+/plugin marketplace add yu-fukunaga/agent-plugin-for-dev
+/plugin install yu-dev@agent-plugin-for-dev
 ```
 
 ### Antigravity CLI (agy)
 
 ```
-agy plugin install https://github.com/yu-fukunaga/dev-agent-plugin
+agy plugin install https://github.com/yu-fukunaga/agent-plugin-for-dev
 ```
 
 ## Layout
